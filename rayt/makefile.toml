@@ -7,10 +7,12 @@ args = [
     "build"
 ]
 
-[tasks.build-examples]
+[tasks.build-example]
 command = "cargo"
 args = [
-    "build"
+    "build",
+    "--example",
+    "${@}"
 ]
 
 [tasks.dev]
